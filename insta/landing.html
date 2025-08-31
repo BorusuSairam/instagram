@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Menu</title>
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css">
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+        }
+       .menu {
+            height: 685px;
+            width: 240px;
+            border-right: 1px solid #dbdbdb;
+            padding: 20px;
+            background-color: #fff;
+             position:relative;
+            top:6px;
+            position:fixed
+        }
+        .menu img.logo {
+            height: 50px;
+            width: 150px;
+            margin-bottom: 30px;
+        }
+        .menu a {
+            font-size: 18px;
+            padding:10px;
+            /* height:40px; */
+            margin-left:10px;
+            text-decoration: none;
+            color: black;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            transition: background 0.2s;
+        }
+        .menu a:hover {
+            background-color: #f2f2f2;
+            
+        }
+        .menu img.reels {
+            width: 35px;
+            height: 35px;
+            object-fit: contain;
+        }
+        .menu i {
+            font-size: 22px;
+        }
+        .stories {
+            margin-left: 430px; /* pushes content to the right of menu */
+            padding: 20px;
+            display: flex;
+            gap: 25px;position:relative;
+
+            
+        }
+      .story {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 4px solid transparent; /* transparent so gradient shows properly */
+    background: linear-gradient(45deg, 
+        #feda75, 
+        #fa7e1e, 
+        #d62976, 
+        #962fbf, 
+        #4f5bd5
+    ) border-box;
+    
+}
+
+.story img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+        .username {
+           
+            font-size: 12px;
+            color: black;
+            margin-top:5px;
+            text-align: center;            
+        }
+.post{
+    height:650px;
+    width:500px;
+    margin:60px auto
+
+        }
+        .channel {
+    width: 30px;
+    height:30px;
+    border-radius: 50%;
+    border: 2px solid transparent; /* transparent so gradient shows properly */
+    background: linear-gradient(45deg, 
+        #feda75, 
+        #fa7e1e, 
+        #d62976, 
+        #962fbf, 
+        #4f5bd5
+    ) border-box;
+    
+}
+
+.channel img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border:1px solid #dbdbdb;
+}
+.post .dots{
+    font-size:22px;
+    margin-left:290px;
+}
+.photo{
+    height:500px;
+    width:100%;
+    border-radius: 6px;
+    margin-top:9px;
+}
+.icons{
+    height:20px;
+    width:100%;
+   
+    margin-top:1px
+}
+.icons a,i{
+    margin-left:5px;
+    font-size: 20px;
+    color:black;
+    text-decoration: none;
+}
+.icons a,i:hover{
+    color:rgba(0, 0, 0, 0.471);
+
+}
+.post p{
+    font-weight: bold;
+    font-size:14px;
+    color:black;
+}
+.switch{
+    text-decoration: none;
+    color:blueviolet;
+    font-weight: bold;
+    font-size: 13px;
+    margin-left:17px;
+}
+.switch:hover{
+    text-decoration: underline;
+}
+    </style>
+</head>
+<body>
+     <div class="menu">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Instagram_logo.svg/1280px-Instagram_logo.svg.png" 
+             class="logo"><br>
+
+        <a href="landing.html" target="_self" style="font-weight: bold;margin-left:15px"><i class="bi bi-house-door-fill"></i> Home</a>
+        <a href="search.html"><i class="bi bi-search" style="margin-left: 10px;"></i> Search</a>
+        <a href="explore.html" target="_self" style="margin-left: 12px;"><i class="bi bi-play-btn"></i> Explore</a>
+        <a href="reels.html" target="_self" style="gap:4px;margin-left:17px"><img src="https://static.thenounproject.com/png/4512655-200.png" class="reels" style="position:relative;right:7px"> Reels</a>
+        <a href="messages.html"><i class="bi bi-chat"></i> Messages</a>
+        <a href=""><i class="bi bi-heart"></i> Notifications</a>
+        <a href=""><i class="bi bi-plus-square"></i> Create</a>
+        <a href="dashboard.html" target="_self"><i class="bi bi-grid"></i> Dashboard</a>
+        <a href="profile.html" target="_self"><i class="bi bi-person-circle"></i> Profile</a>
+        <a href=""><i class="bi bi-list"></i> More</a>
+    </div>
+     <div class="stories">
+        <div class="story">
+                    <img src="./media/king of movie.jpg" alt="Profile">
+            <div class="username">kingofmov...</div>
+        </div>
+        <div class="story">
+                    <img src="./media/dancer.jpg" alt="Profile">
+            <div class="username">samskruth...</div>
+        </div>
+        <div class="story">
+                    <img src="./media/thyview.jpg" alt="Profile">
+            <div class="username">thyview</div>
+        </div>
+        <div class="story">
+                    <img src="./media/lokesh.jpg" alt="Profile">
+            <div class="username">lokesh_bo...</div>
+        </div>
+        <div class="story">
+                    <img src="./media/pk.jpg" alt="Profile">
+            <div class="username">pawankaly...</div>
+        </div>
+        <div class="story">
+                    <img src="./media/dvv.jpg" alt="Profile">
+            <div class="username">dvvmovies...</div>
+        </div>
+        <a href=""><img src="https://cdn-icons-png.flaticon.com/512/159/159606.png" style="height:25px;width:25px;position:absolute;right:43%;top:50px;filter: brightness(0) invert(1);"></a>
+        <div style="display:flex;gap:16px;align-items: center;margin-left:30px;">
+            <img src="./media/profile.jpg" style="height:50px;width:50px;border-radius: 50%;">
+            <div>
+                <h5 style="margin-top:7px;">Sairam__borusu_</h5>
+                <p style="font-size: 15px;color:gray">サイラム Borusu</p>
+            </div>
+            <div>
+                <a href="" class="switch">Switch</a>
+            </div>
+        </div>
+    </div>
+    <!-- insta post -->
+    <div class="post">
+       <div style="display:flex;gap:7px">
+         <div class="channel">
+             <img src="./media/king of movie.jpg" alt="Profile">
+        </div>
+        <p style="font-size: 14px;font-weight: bold;margin-top: 4px;">kingofmovieupdates</p>
+         <a href=""><i class="bi bi-three-dots fs-4 dots"></i></a>
+       </div>
+       <img src="./media/post1.jpg" class="photo">
+       <div style="display:flex;gap:5px;margin-top: 2px;" class="icons" >
+        <a href=""><i class="bi bi-heart"></i></a><br>
+        <a href=""><i class="bi bi-chat"></i></a><br>
+       <a href=""> <i class="bi bi-send"></i></a><br>
+        <a href="" style="margin-left:340px;"><i class="bi bi-bookmark"></i></a>
+       </div>
+         <p style="margin-top: 13px;margin-left: 10px;;">46 likes</p>
+        <p style="margin-top: 5px;margin-left: 10px;">Kingofmovieupdates<span style="font-weight: 400;margin-left:5px">One last shot at redemption ⚡...</span><span style="color:grey;font-weight: 400;">more</span></p>
+        
+       </div>
+
+ <div style="height:650px;
+    width:500px;
+    margin:auto;position:relative;bottom:59px" class="post">
+       <div style="display:flex;gap:7px">
+         <div class="channel">
+             <img src="./media/rcdp.jpg" alt="Profile">
+        </div>
+        <p style="font-size: 14px;font-weight: bold;margin-top: 4px;">alwaysramcharan</p>
+         <a href=""><i class="bi bi-three-dots fs-4 dots"></i></a>
+       </div>
+       <img src="./media/WhatsApp Image 2025-08-15 at 09.42.51_0b2e8a2c.jpg" class="photo">
+       <div style="display:flex;gap:5px;margin-top: 2px;" class="icons" >
+        <a href=""><i class="bi bi-heart"></i></a><br>
+        <a href=""><i class="bi bi-chat"></i></a><br>
+       <a href=""> <i class="bi bi-send"></i></a><br>
+        <a href="" style="margin-left:340px;"><i class="bi bi-bookmark"></i></a>
+       </div>
+         <p style="margin-top: 13px;margin-left: 10px;;">1.8M likes</p>
+        <p style="margin-top: 5px;margin-left: 10px;">alwaysramcharan<span style="font-weight: 400;margin-left:5px">changeover for @peddi🔥...</span><span style="color:grey;font-weight: 400;">more</span></p>
+       </div>
+
+        <div style="height:650px;
+    width:500px;
+    margin:auto;position:relative;bottom:60px" class="post">
+       <div style="display:flex;gap:7px">
+         <div class="channel">
+             <img src="./media/amrith.jpg" alt="Profile">
+        </div>
+        <p style="font-size: 14px;font-weight: bold;margin-top: 4px;">amrith ayier</p>
+         <a href=""><i class="bi bi-three-dots fs-4 dots"></i></a>
+       </div>
+       <img src="./media/WhatsApp Image 2025-08-15 at 09.42.55_09d9f116.jpg" class="photo">
+       <div style="display:flex;gap:5px;margin-top: 2px;" class="icons" >
+        <a href=""><i class="bi bi-heart"></i></a><br>
+        <a href=""><i class="bi bi-chat"></i></a><br>
+       <a href=""> <i class="bi bi-send"></i></a><br>
+        <a href="" style="margin-left:340px;"><i class="bi bi-bookmark"></i></a>
+       </div>
+         <p style="margin-top: 13px;margin-left: 10px;;">105k likes</p>
+        <p style="margin-top: 5px;margin-left: 10px;">amrith ayier<span style="font-weight: 400;margin-left:5px">😍🤗...</span><span style="color:grey;font-weight: 400;">more</span></p>
+       </div>
+
+</body>
+</html>

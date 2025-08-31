@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        *{
+            padding:0;
+            margin:0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        .menu {
+            height: 685px;
+            width: 240px;
+            border-right: 1px solid #dbdbdb;
+            padding: 20px;
+            background-color: #fff;
+             position:relative;
+            top:6px;
+            position:fixed
+        }
+        .menu img.logo {
+            height: 50px;
+            width: 150px;
+            margin-bottom: 30px;
+        }
+        .menu a {
+            font-size: 18px;
+            padding:10px;
+            /* height:40px; */
+            margin-left:10px;
+            text-decoration: none;
+            color: black;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            transition: background 0.2s;
+        }
+        .menu a:hover {
+            background-color: #f2f2f2;
+            
+        }
+        .menu img.reels {
+            width: 35px;
+            height: 35px;
+            object-fit: contain;
+        }
+        .menu i {
+            font-size: 22px;
+        }
+        .profile{
+            height:120px;
+            width:120px;
+            border-radius: 50%;
+            margin-top:50px;
+        }
+        .p1{
+            display:flex;
+            gap:10px;
+            align-items: center;
+            margin-bottom: 11px;
+        }
+        .p1 p{
+            font-size: 17px;
+            font-weight:400 ;
+        }
+        .p1 i{
+            font-size: 25px;;
+        }
+        .p1 button{
+            padding:8px;
+            border-radius: 7px;
+            font-weight: bold;
+            color:white;
+             background-color: rgba(128, 128, 128, 0.704);
+           
+            border:none
+        }
+         .p1 button:hover{
+             background-color: gray;  
+         }
+         .threat:hover{
+             background-color: gray
+
+         }
+        .p2{
+            display:flex;
+            align-items: center;
+            gap:25px;
+            margin-top:15px;
+            margin-bottom: 11px;
+  
+        }
+        .p2 span{
+            font-weight: bold;
+        }
+        .threat{
+             padding:8px;
+            border-radius: 13px;
+            font-weight: 500;
+            color:white;
+             background-color: rgba(128, 128, 128, 0.704);
+            border:none;
+            margin-top: 5px;
+            
+        }
+        .icons{
+            display:flex;
+            gap:250px;
+            margin-left:35%;
+            margin-top:110px
+        }
+        .icons .reels{
+             width: 35px;
+            height: 35px;
+            object-fit: contain;
+
+        }
+        .images{
+            display:flex;
+             margin-left:28%;
+        }
+        .images img{
+            height:450px;
+            width:350px;
+        }
+        section{
+            display:flex;
+             margin-left:28%;
+             margin-bottom:220px;
+             position: relative;
+             bottom:450px;
+
+        }
+        section div{
+             height:450px;
+            width:350px;
+            background-color: black;
+            opacity:0;
+        }
+        section div:hover{
+            opacity:0.5
+        }
+         iframe {
+      position: absolute;
+      top: 0;
+      left: 200px; /* push after sidebar */
+      width: calc(100% - 200px);
+      height: 100vh;
+      border: none;
+
+      /* Animation */
+      transform: translateX(-100%);
+      opacity: 0;
+      animation: slideIn 0.6s forwards;
+    }
+
+    @keyframes slideIn {
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }}
+        
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Instagram_logo.svg/1280px-Instagram_logo.svg.png" 
+             class="logo"><br>
+
+        <a href="landing.html" target="_self" style="font-weight: bold;"><i class="bi bi-house-door-fill"></i> Home</a>
+        <a href="search.html" target="_self"><i class="bi bi-search"></i> Search</a>
+        <a href="explore.html" target="_self"><i class="bi bi-play-btn"></i> Explore</a>
+        <a href="reels.html" target="_self" style="gap:4px;"><img src="https://static.thenounproject.com/png/4512655-200.png" class="reels" style="position:relative;right:7px">Reels</a>
+        <a href="messages.html" target="_self"><i class="bi bi-chat"></i> Messages</a>
+        <a href=""><i class="bi bi-heart"></i> Notifications</a>
+        <a href=""><i class="bi bi-plus-square"></i> Create</a>
+        <a href="dashboard.html" target="_self"><i class="bi bi-grid"></i> Dashboard</a>
+        <a href="profile.html" target="_self"><i class="bi bi-person-circle"></i> Profile</a>
+        <a href=""><i class="bi bi-list"></i> More</a>
+       
+
+    </div>
+    
+   
+<div style="height:900px">
+    <div style="display:flex;gap:30px;margin-left:33%;margin-top: 30px;">
+        <img src="./media/profile.jpg" class="profile">
+        <div>
+            <div class="p1">
+                <p>Sairam__borusu_</p>
+                <button>Edit Profile</button>
+                <button>View Archive</button>
+                <i class="bi bi-gear-wide"></i>
+            </div>
+            <div class="p2">
+               <p><span>30</span> posts</p>
+               <p><span>176 </span>followers</p>
+               <p><span>285</span> following</p>
+            </div>
+             <div style="margin-top:8px;">
+        <h4>サイラム Borusu</h4>
+        <button class="threat"><i class="bi bi-threads"></i>Sairam__borusu_</button>
+        <p style="color:gray;margin-top: 3px;">Dancer</p>
+        <p>Wish me on june 3rd🍫</p>
+        <p>Fan of PSPK🤩</p>
+        <p>Editor,Introvert</p>
+       </div>
+        </div>
+    </div>
+    <div class="icons">
+        <i class="bi bi-grid-3x3"></i>
+        <img src="https://static.thenounproject.com/png/4512655-200.png" class="reels">
+        <i class="bi bi-bookmark"></i>
+        <i class="bi bi-person-square"></i>
+    </div>
+    <div class="images">
+        <img src="./media/WhatsApp Image 2025-08-16 at 23.07.41_4962b0aa.jpg">
+        <img src="./media/WhatsApp Image 2025-08-16 at 23.07.42_1224cb19.jpg">
+        <img src="./media/WhatsApp Image 2025-08-16 at 23.07.42_9b462b96.jpg">
+    </div>
+     <section class="images">
+        <div></div>
+        <div></div>
+        <div></div>
+     </section></div>
+</body>
+</html>

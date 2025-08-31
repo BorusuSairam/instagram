@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+         *{
+            padding:0;
+            margin:0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        .menu {
+            height: 685px;
+            width: 240px;
+            border-right: 1px solid #dbdbdb;
+            padding: 20px;
+            background-color: #fff;
+            position:relative;
+            top:6px;
+            position:fixed
+            
+        }
+        .menu img.logo {
+            height: 50px;
+            width: 150px;
+            margin-bottom: 30px;
+        }
+        .menu a {
+            font-size: 18px;
+            padding:10px;
+            /* height:40px; */
+            margin-left:10px;
+            text-decoration: none;
+            color: black;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            transition: background 0.2s;
+        }
+        .menu a:hover {
+            background-color: #f2f2f2;
+            
+        }
+        .menu img.reels {
+            width: 35px;
+            height: 35px;
+            object-fit: contain;
+        }
+        .menu i {
+            font-size: 22px;
+        }
+    table {
+      border-collapse: collapse;
+      margin: auto;
+      margin-left:29%;
+      margin-top:50px;
+    }
+    table td {
+      width: 290px;   /* adjust size */
+      height: 250px;
+      /* black gap */
+      padding: 0;
+    }
+    table td img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover; /* fill cell */
+      display: block;
+    }
+    .shadow{
+      border-collapse: collapse;
+      margin: auto;
+      margin-left:29%;
+      position: absolute;
+      top:9px;
+      right:210px;
+      margin-top:42px;
+     
+    }
+    .shadow td:hover{
+        opacity:0.3
+    }
+    .shadow td {
+      width: 290px;   /* adjust size */
+      height: 250px;
+      /* black gap */
+      padding: 0;
+      background-color: black;
+      opacity:0;
+    }
+   
+  </style>
+</head>
+<body>
+     <div class="menu">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Instagram_logo.svg/1280px-Instagram_logo.svg.png" 
+             class="logo"><br>
+
+        <a href="landing.html" target="_self" style="font-weight: bold;"><i class="bi bi-house-door-fill"></i> Home</a>
+        <a href="search.html"><i class="bi bi-search"></i> Search</a>
+        <a href="explore.html" target="_self"><i class="bi bi-play-btn"></i> Explore</a>
+        <a href="reels.html" target="_self" style="gap:4px;"><img src="https://static.thenounproject.com/png/4512655-200.png" class="reels" style="position:relative;right:7px"> Reels</a>
+        <a href="messages.html"><i class="bi bi-chat"></i> Messages</a>
+        <a href=""><i class="bi bi-heart"></i> Notifications</a>
+        <a href=""><i class="bi bi-plus-square"></i> Create</a>
+        <a href="dashboard.html" target="_self"><i class="bi bi-grid"></i> Dashboard</a>
+        <a href="profile.html" target="_self"><i class="bi bi-person-circle"></i> Profile</a>
+        <a href=""><i class="bi bi-list"></i> More</a>
+    </div>
+  <table>
+    <tr>
+      <td><img src="./media/explore1.jpg"></td>
+      <td><img src="./media/explore2.jpg"></td>
+      <td rowspan="2" style="position:absolute"><img src="./media/explore3.jpg" style="height:502px">
+    <img src="https://img.icons8.com/ios_filled/512/FFFFFF/instagram-reel.png" style="height:30px;
+    width:30px;position:absolute;top:10px;right:7px;color:white"></td>
+    </tr>
+    <tr>
+      <td><img src="./media/explore5.jpg"></td>
+      <td><img src="./media/explore6.jpg"></td>
+    </tr>
+    <tr>
+      <td rowspan="2" style="position:absolute"><img src="./media/explore4.jpg" style="height:502px">
+    <img src="https://img.icons8.com/ios_filled/512/FFFFFF/instagram-reel.png" style="height:30px;
+    width:30px;position:absolute;top:10px;right:12px;color:white"></td>
+      <td ><img src="./media/explore7.jpg"></td>
+      <td><img src="./media/explore8.jpg"></td>
+    </tr>
+    <tr>
+      <td><img src="./media/explore9.jpg"></td>
+      <td><img src="./media/og.jpg"></td>
+      <td><img src="./media/explore9.jpg"></td>
+    </tr>
+  </table>
+  <table class='shadow'>
+    <tr>
+        <td></td>
+        <td></td>
+        <td rowspan="2"></td>
+    </tr>
+      <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td rowspan="2"></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+       
+    </tr>
+
+  </table>
+</body>
+</html>
